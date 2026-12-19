@@ -1,8 +1,5 @@
 # Phylogenomic and Human-Genetic De-Biasing of Network Pharmacology in *Artemisia*
 
-[![Affiliation](https://shields.io)]()
-[![Python](https://shields.io)]()
-[![License: MIT](https://shields.io)](LICENSE)
 
 ## Overview
 Standard *in silico* network pharmacology pipelines suffer from severe database and literature bias—frequently predicting ubiquitous phytochemicals (e.g., widespread flavonoids) and over-studied human hub genes (*TP53*, *TNF*, *AKT1*) regardless of biological specificity.
