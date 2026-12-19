@@ -4,7 +4,7 @@
 ## Overview
 Standard *in silico* network pharmacology pipelines suffer from severe database and literature bias—frequently predicting ubiquitous phytochemicals (e.g., widespread flavonoids) and over-studied human hub genes (*TP53*, *TNF*, *AKT1*) regardless of biological specificity.
 
-This repository implements a **reproducible computational framework** developed within the **Meharry Center for Intelligent Biosystems and Quantum Science (MeBiQS)** and the **Department of Biomedical Data Science (Meharry Medical College)** to isolate clade-specific therapeutic mechanisms in the medicinal genus *Artemisia* L.:
+This repository implements a **reproducible computational framework** developed to isolate clade-specific therapeutic mechanisms in the medicinal genus *Artemisia* L.:
 
 1. **Phylogenomic Subtraction (`MSBD 501`):** Maximum-likelihood chloroplast phylogenomics (`MAFFT` + `IQ-TREE 2`) paired with curated natural-product profiles (`LOTUS` / `Wikidata`) to separate conserved botanical background chemistry from lineage-specific sesquiterpene lactones.
 2. **Target Prediction & Bias Quantification (`MSBD 501`):** Mapping curated metabolites to human protein targets (`ChEMBL REST API`) and applying a *Phylogenetic Specificity Score* and Fisher’s exact test against non-medicinal sister taxa to eliminate ubiquitous flavonoid overlap.
